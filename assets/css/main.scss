@@ -42,3 +42,16 @@
   text-underline-offset: 2px;
   border-bottom: none;
 }
+
+// LOCAL ADDITION: site accent colour (template default was purple #b509ac / cyan #2698ba).
+// Light mode uses #0076df (the template's "blue"); dark mode uses #0086fe so it stays readable.
+:root {
+  --global-theme-color: #0076df;
+  --global-hover-color: #0076df;
+  --global-code-bg-color: rgba(0, 118, 223, 0.05);
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #0086fe;
+  --global-hover-color: #0086fe;
+}
