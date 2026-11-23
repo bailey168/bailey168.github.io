@@ -1,0 +1,26 @@
+# Badge colours/links for the "abbr" field in _bibliography/papers.bib
+"SOBP":
+  url: https://sobp.org/
+  color: "#1f4e79"
+"SCMR":
+  url: https://scmr.org/
+  color: "#b22222"
+"CCNP":
+  url: https://www.ccnp.ca/
+  color: "#2e7d32"
+"ARIA":
+  color: "#6a1b9a"
+"IMS":
+  url: https://ims.utoronto.ca/
+  color: "#00204e"
+"T-CAIREM":
+  url: https://tcairem.utoronto.ca/
+  color: "#00796b"
+"RI-MUHC":
+  url: https://rimuhc.ca/
+  color: "#c2185b"
+"MRM":
+  url: https://onlinelibrary.wiley.com/journal/15222594
+  color: "#5d4037"
+"Preprint":
+  color: "#616161"

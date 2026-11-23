@@ -1,0 +1,7 @@
+# Social/contact icons shown on the About page, in this order.
+# Keys come from the jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+# PRIVACY: do not add a phone number (e.g. whatsapp_number) here.
+email: bailey.ng@mail.utoronto.ca
+linkedin_username: ng-bailey
+github_username: bailey168
+cv_pdf: /assets/pdf/Bailey_Ng_CV.pdf
