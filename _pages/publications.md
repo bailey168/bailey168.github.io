@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Journal manuscripts first, then conference abstracts and presentations. Click a figure to enlarge it.
+description: Journal manuscripts, then conference abstracts and presentations, newest first. Click a figure to enlarge it.
 nav: true
 nav_order: 2
 ---
@@ -17,6 +17,6 @@ nav_order: 2
 
 <h2 class="bibliography">Conference abstracts and presentations</h2>
 
-{% bibliography --query @*[category=conference] %}
+{% bibliography --query @*[category=conference] --group_by none %}
 
 </div>

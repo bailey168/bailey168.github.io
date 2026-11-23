@@ -55,3 +55,16 @@ html[data-theme="dark"] {
   --global-theme-color: #0086fe;
   --global-hover-color: #0086fe;
 }
+
+// LOCAL ADDITION: readable section headings on /publications/ (gem default is the faint divider colour, right-aligned)
+.publications h2.bibliography {
+  color: var(--global-text-color);
+  font-weight: 500;
+  text-align: left;
+}
+
+// LOCAL ADDITION: venue badges always have white text (badges without a link, e.g. Preprint/ARIA, were dark)
+.publications ol.bibliography li .abbr abbr,
+.publications ol.bibliography li .abbr abbr div {
+  color: #fff !important;
+}
