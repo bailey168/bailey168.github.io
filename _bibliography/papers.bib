@@ -3,12 +3,16 @@
 
 % Bailey's publications. Rendered on /publications/ by jekyll-scholar, grouped by year (newest first).
 % "Ng, B." is bolded automatically (see scholar.last_name / first_name in _config.yml).
+% category = {journal} or {conference} (required): decides which section of /publications/ it appears in.
+% preview = {file.png} (journal papers): figure from assets/img/publication_preview/, shown beside the entry.
 % Useful optional fields: selected={true} (shows on the About page), abbr (badge, styled in _data/venues.yml),
 % doi, url, html, pdf (file in assets/pdf/), poster, code, abstract, bibtex_show={true}.
 
 % ---------------------------------------------------------------- Journal manuscripts
 
 @unpublished{ng2026gnn,
+  category = {journal},
+  preview  = {gnn.png},
   abbr     = {Preprint},
   title    = {Graph neural networks and machine learning models predict cognitive function from brain connectivity networks},
   author   = {Ng, B. and Nkansah, I. O. and Abdelhack, M. and Morgan, S. E. and Bullmore, E. T. and Blumberger, D. M. and Liston, C. and Williams, L. and Pizzagalli, D. A. and Grosenick, L. and Zhukovsky, P.},
@@ -18,6 +22,8 @@
 }
 
 @unpublished{hu2026proteomic,
+  category = {journal},
+  preview  = {proteomics.jpg},
   abbr   = {Preprint},
   title  = {Proteomic and Metabolomic Markers of Cognitive and Brain Health in Older Adults},
   author = {Hu, J. and Khurmi, A. and Chin, C. and Ng, B. and Hartwick, B. and Blumberger, D. and Voineskos, A. and Tripathy, S. and Rabin, J. and Felsky, D. and Zhukovsky, P.},
@@ -26,6 +32,8 @@
 }
 
 @unpublished{eyre2026t1t2,
+  category = {journal},
+  preview  = {multitask.png},
   abbr    = {MRM},
   title   = {Accelerated Joint T1-T2 Quantification in Cardiac Magnetic Resonance Multitasking Using Extended Phase Graph Dictionaries},
   author  = {Eyre, K. and Christodoulou, A. G. and Mao, X. and Cao, T. and Chen, Z. and Calarnou, P. and Ng, B. and Roy, C. W. and Van Heeswijk, R. B. and Benovoy, M. and Friedrich, M. G. and Chetrit, M. and Yerly, J.},
@@ -36,6 +44,7 @@
 % ---------------------------------------------------------------- Conference presentations
 
 @inproceedings{ng2026sobp,
+  category = {conference},
   abbr      = {SOBP},
   title     = {Graph neural networks and machine learning models predict cognitive function from brain connectivity networks},
   author    = {Ng, B. and Nkansah, I. O. and Abdelhack, M. and Vatter, J. and Liston, C. and Blumberger, D. M. and Pizzagalli, D. A. and Jacobsen, A. and Grosenick, L. and Zhukovsky, P.},
@@ -45,6 +54,7 @@
 }
 
 @inproceedings{giansante2026sobp,
+  category = {conference},
   abbr      = {SOBP},
   title     = {Brain Connectivity Predictors of Response to Brain Stimulation Treatment for Major Depression: Results From the CARTBIND Clinical Trial},
   author    = {Giansante, D. and Ng, B. and Abdulrasul, H. and Abdelhack, M. and Daskalakis, Z. J. and Downar, J. and Vila-Rodriguez, F. and Pizzagalli, D. A. and Blumberger, D. M. and Zhukovsky, P.},
@@ -54,6 +64,7 @@
 }
 
 @inproceedings{hu2026sobp,
+  category = {conference},
   abbr      = {SOBP},
   title     = {Proteomic and metabolomic markers of cognition in older adults with and without dementia},
   author    = {Hu, J. and Ng, B. and Vieira, E. and Voineskos, A. N. and Tripathy, S. and Rabin, J. and Felsky, D. and Zhukovsky, P.},
@@ -63,6 +74,7 @@
 }
 
 @inproceedings{alibrahim2026sobp,
+  category = {conference},
   abbr      = {SOBP},
   title     = {Resting-state functional connectivity correlates of neuroticism in individuals with major depression},
   author    = {Alibrahim, S. and Ng, B. and Pizzagalli, D. A. and Zhukovsky, P.},
@@ -72,6 +84,7 @@
 }
 
 @inproceedings{ng2025aria,
+  category = {conference},
   abbr      = {ARIA},
   title     = {Predicting Cognitive Function from Brain Connectivity},
   author    = {Ng, B. and Jacobsen, A. and Zhukovsky, P.},
@@ -81,6 +94,7 @@
 }
 
 @inproceedings{zhukovsky2025ccnp,
+  category = {conference},
   abbr      = {CCNP},
   title     = {Brain connectivity predictors of response to transcranial magnetic stimulation in major depression: results from the CARTBIND clinical trial},
   author    = {Zhukovsky, P. and Giansante, D. and Ng, B. and Abdulrasul, H. and Abdelhack, M. and Daskalakis, Z. J. and Downar, J. and Vila-Rodriguez, F. and Hawco, C. and Pizzagalli, D. A. and Blumberger, D. M.},
@@ -90,6 +104,7 @@
 }
 
 @inproceedings{giansante2025ims,
+  category = {conference},
   abbr      = {IMS},
   title     = {Brain Connectivity Predictors of Response to Brain Stimulation Treatment for Major Depression},
   author    = {Giansante, D. and Ng, B. and Abdulrasul, H. and Abdelhack, M. and Voineskos, A. and Daskalakis, Z. J. and Downar, J. and Vila-Rodriguez, F. and Pizzagalli, D. A. and Blumberger, D. and Zhukovsky, P.},
@@ -101,6 +116,7 @@
 }
 
 @article{ng2025scmr,
+  category = {conference},
   abbr      = {SCMR},
   title     = {Prediction of Ischemic Cardiomyopathy Using a Deep Neural Network with Non-contrast Cine Cardiac Magnetic Resonance Images},
   author    = {Ng, B. and Eyre, K. and Chetrit, M.},
@@ -113,6 +129,7 @@
 }
 
 @inproceedings{zhang2023tcairem,
+  category = {conference},
   abbr      = {T-CAIREM},
   title     = {NLP and Machine Learning Pipeline to Automate Extraction of Clinical Injury Data},
   author    = {Zhang, E. and Celik, A. and Singh, N. and Yao, K. and Ng, B. and Naran, A. and Rosenfield, D. and Taylor, D. and Singh, D.},
@@ -122,6 +139,7 @@
 }
 
 @inproceedings{eyre2023scmr,
+  category = {conference},
   abbr      = {SCMR},
   title     = {3D Cardiac Magnetic Resonance Multitasking: First Clinical Experience},
   author    = {Eyre, K. and Liang, H. and Ng, B. and Benovoy, M. and Christodoulou, A. G. and Mao, X. and Friedrich, M. and Chetrit, M.},
@@ -131,6 +149,7 @@
 }
 
 @article{alqahtani2023scmr,
+  category = {conference},
   abbr      = {SCMR},
   title     = {The Difference of Suitable Inversion Times for Late Gadolinium Enhancement Cardiac Magnetic Resonance Imaging Between Right and Left Ventricles},
   author    = {Alqahtani, M. and Chetrit, M. and Rafiee, M. and Haririsanati, L. and Eyre, K. and Ng, B. and Luu, J. and Friedrich, M.},
@@ -143,6 +162,7 @@
 }
 
 @inproceedings{gomez2022rimuhc,
+  category = {conference},
   abbr      = {RI-MUHC},
   title     = {Morphological Reconstructions of VIP Interneurons in the Motor Cortex},
   author    = {Gomez, I. and Ng, B. and McFarlan, A. and Sjöström, J.},
