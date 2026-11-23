@@ -19,6 +19,4 @@ related_publications: true
 
 **Tools:** Python, NLP
 
-### Related work
-
-{% cite zhang2023tcairem %}
+{% nocite zhang2023tcairem %}

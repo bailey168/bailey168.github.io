@@ -17,6 +17,4 @@ related_publications: true
 - Separately, identified resting-state functional connectivity correlates of neuroticism in people with major depression
 - Contributed to abstracts at CCNP 2025, the IMS Summer Research Day 2025 (Best Poster award) and SOBP 2026
 
-### Related work
-
-{% cite giansante2026sobp zhukovsky2025ccnp giansante2025ims alibrahim2026sobp %}
+{% nocite giansante2026sobp zhukovsky2025ccnp giansante2025ims alibrahim2026sobp %}

@@ -68,3 +68,10 @@ html[data-theme="dark"] {
 .publications ol.bibliography li .abbr abbr div {
   color: #fff !important;
 }
+
+// LOCAL ADDITION: zoomed images must sit above the fixed navbar/footer (Bootstrap z-index 1030); gem uses 999,
+// which let the navbar and footer cover the top and bottom of an enlarged figure.
+.medium-zoom-overlay,
+.medium-zoom-image--opened {
+  z-index: 1040;
+}

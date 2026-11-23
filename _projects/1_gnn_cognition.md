@@ -22,6 +22,4 @@ related_publications: true
 
 <!-- TODO: add a figure (save it in assets/img/ and use the figure.liquid include, see docs/CUSTOMIZE.md) -->
 
-### Related work
-
-{% cite ng2026gnn ng2026sobp ng2025aria %}
+{% nocite ng2026gnn ng2026sobp ng2025aria %}

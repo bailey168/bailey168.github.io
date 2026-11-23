@@ -20,6 +20,4 @@ related_publications: true
 
 **Tools:** Python, TensorFlow, R
 
-### Related work
-
-{% cite ng2025scmr eyre2026t1t2 eyre2023scmr alqahtani2023scmr %}
+{% nocite ng2025scmr eyre2026t1t2 eyre2023scmr alqahtani2023scmr %}
