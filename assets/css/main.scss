@@ -75,3 +75,12 @@ html[data-theme="dark"] {
 .medium-zoom-image--opened {
   z-index: 1040;
 }
+
+// LOCAL ADDITION: award boxes are static labels, not clickable buttons (the hidden panel only repeated the text)
+.publications ol.bibliography li .links a.award.btn {
+  pointer-events: none;
+  cursor: default;
+}
+.publications ol.bibliography li div.award.hidden {
+  display: none !important;
+}
