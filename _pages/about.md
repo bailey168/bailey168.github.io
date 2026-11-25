@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>Toronto, ON, Canada</p>
 
-selected_papers: true # lists bib entries marked selected={true}
+selected_papers: false # true would list bib entries marked selected={true}
 social: true # shows the icons from _data/socials.yml
 
 announcements:

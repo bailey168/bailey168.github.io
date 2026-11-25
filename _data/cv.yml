@@ -6,10 +6,6 @@ cv:
   email: bailey.ng@mail.utoronto.ca
   location: Toronto, ON, Canada
   image: ""
-  summary: >-
-    Machine learning researcher with a background in neuroscience, cardiology and biomedical research. Experienced in deep learning pipelines for
-    cognitive function prediction, cardiovascular pathology classification, and clinical injury data extraction. Focused on applying ML to improve
-    diagnostic accuracy and patient outcomes, with an emphasis on interpretability and transparency.
 
   social_networks:
     - network: GitHub

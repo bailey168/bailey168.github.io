@@ -84,3 +84,8 @@ html[data-theme="dark"] {
 .publications ol.bibliography li div.award.hidden {
   display: none !important;
 }
+
+// LOCAL ADDITION: slightly smaller contact icons on the About page (gem default 4rem)
+.social .contact-icons {
+  font-size: 3rem;
+}
