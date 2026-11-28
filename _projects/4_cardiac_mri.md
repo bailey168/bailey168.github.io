@@ -1,23 +1,26 @@
 ---
 layout: page
 title: Deep learning for cardiac MRI
-description: Classifying cardiovascular pathology from non-contrast cine CMR (92% accuracy)
-importance: 4
-category: research
-related_publications: true
+description: Detecting ischemic cardiomyopathy from non-contrast cine cardiac MRI
+importance: 5
 ---
 
-**Where:** The Courtois CMR Research Group, McGill University Health Centre (2022–2025)
+**Affiliation:** The Courtois CMR Research Group, McGill University Health Centre (2023–2025) · Presented at SCMR 2025
 
-**Question.** Can we detect heart disease, such as ischemic cardiomyopathy, from routine **non-contrast** cine cardiac MRI? That would avoid the need for a gadolinium contrast agent.
+## Background
 
-**What I did**
+Detecting heart muscle damage on cardiac MRI normally requires a gadolinium contrast agent, which adds time and complexity to the scan. Cine images are part of almost every exam and need no contrast. Deep learning may be able to find signs of damage in them.
 
-- Built a fully automated deep learning pipeline in TensorFlow that classifies cardiovascular pathology from cine MRI, reaching **92% accuracy**
-- Optimized cine MRI segmentation algorithms
-- Ran statistical analyses in R to evaluate novel MRI techniques, including CMR Multitasking
-- Presented first-author work at SCMR 2025
+## Approach
 
-**Tools:** Python, TensorFlow, R
+We built a fully automated pipeline that classifies patients as having ischemic cardiomyopathy (ICMP) or being healthy, using only cine images.
 
-{% nocite ng2025scmr eyre2026t1t2 eyre2023scmr alqahtani2023scmr %}
+- **Data:** 81 ICMP patients and 121 healthy volunteers, scanned on clinical 3T MRI
+- **Preprocessing:** each patient's short-axis cine stack combined into one normalized 3D array
+- **Model:** a pre-trained ResNet50 adapted to this input
+
+## Findings
+
+The model reached an **AUC of 0.88** using standard cine images alone. Next steps are testing it in other clinical settings and distinguishing between different heart diseases.
+
+**Tools:** Python, TensorFlow, NumPy, SHAP, R

@@ -23,3 +23,6 @@ __pycache__/
 # Private notes (never commit: the repo is public)
 CLAUDE.md
 PLAN.md
+
+# Local Claude Code settings and hooks (private, never commit)
+.claude/

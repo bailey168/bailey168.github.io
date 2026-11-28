@@ -2,10 +2,9 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research projects in machine learning for neuroimaging, cardiac imaging and clinical data.
+description: Projects in machine learning for neuroimaging, wearables, cardiac imaging, and clinical data.
 nav: true
 nav_order: 3
-display_categories: [research]
 horizontal: false
 ---
 

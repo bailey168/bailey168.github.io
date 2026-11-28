@@ -2,7 +2,6 @@
 # PRIVACY: do not add a phone number here. This file is public.
 cv:
   name: Bailey Ng
-  label: PhD Student, Computer Science
   email: bailey.ng@mail.utoronto.ca
   location: Toronto, ON, Canada
   image: ""
@@ -15,61 +14,37 @@ cv:
 
   sections:
     Education:
-      - institution: University of Toronto
+      - studyType: PhD in Computer Science
+        institution: "University of Toronto · Supervised by Professors Peter Zhukovsky and Arvind Gupta"
         location: Toronto, ON
-        url: https://web.cs.toronto.edu/
-        area: Computer Science
-        studyType: PhD
         start_date: 2026-09
         end_date: present
-        courses: "Reinforcement Learning, Mobile and Digital Health"
 
-      - institution: University of Toronto
+      - studyType: MSc in Applied Computing (AI in Healthcare concentration)
+        institution: "University of Toronto · 4.00 / 4.00 cGPA"
         location: Toronto, ON
-        url: https://web.cs.toronto.edu/
-        area: Applied Computing (AI in Healthcare concentration)
-        studyType: MSc
         start_date: 2024-09
         end_date: 2025-12
-        score: "4.00 / 4.00 cGPA"
-        courses: "Neural Networks and Deep Learning, Theory and Methods for Complex Spatial Data, Visual and Mobile Computing Systems, Topics in Machine Learning: Large Models"
 
-      - institution: McGill University
+      - studyType: BSc in Neuroscience (Neural Computation Stream)
+        institution: "McGill University · 3.92 / 4.00 cGPA"
         location: Montreal, QC
-        url: https://www.mcgill.ca/science/
-        area: Neuroscience (Neural Computation Stream)
-        studyType: BSc
         start_date: 2020-09
         end_date: 2024-04
-        score: "Graduated with Distinction, 3.92 / 4.00 cGPA"
-        highlights:
-          - Launched a Physician Shadowing Program as VP Shadowing for the MedSpecs premed club
 
     Experience:
       - company: Centre for Addiction and Mental Health (CAMH), TIGRlab
-        position: PhD Student
-        location: Toronto, ON
-        start_date: 2026-09
-        end_date: present
-
-      - company: Centre for Addiction and Mental Health (CAMH), TIGRlab
-        position: Research Analyst
-        location: Toronto, ON
-        start_date: 2026-01
-        end_date: 2026-09
-
-      - company: Centre for Addiction and Mental Health (CAMH), TIGRlab
-        position: Machine Learning Intern
+        position: "PhD Student (Sept 2026 – present)<br>Research Analyst (Jan – Sept 2026)<br>Machine Learning Intern (May – Dec 2025)"
         location: Toronto, ON
         start_date: 2025-05
-        end_date: 2025-12
+        end_date: present
         highlights:
-          - Developed graph neural networks and autoencoders (PyTorch) and machine learning models (Elastic Net, PLS regression, XGBoost) to predict cognitive function from neuroimaging data in the UK Biobank (60,000+ participants)
-          - Designed and implemented a flexible, scalable Python pipeline to compute Morphometric INverse Divergence (MIND) structural connectivity networks from brain MRI
-          - Conducted statistical and computational analyses to identify resting-state functional connectivity correlates of neuroticism and to predict depression treatment outcomes
+          - Developed graph neural networks and autoencoders (PyTorch) and machine learning models (Elastic Net, PLS regression, XGBoost) to predict cognitive function from neuroimaging data in the UK Biobank (65,000+ participants)
+          - Designed a scalable, parallel Python pipeline on a SLURM cluster to compute Morphometric INverse Divergence (MIND) structural similarity networks from brain MRI
+          - Conducted statistical and machine learning analyses to identify resting-state functional connectivity correlates of neuroticism and to predict response to serotonergic medication and brain stimulation across multiple clinical trials
           - Mentored new trainees in Python programming, statistical analysis, and model development
           - First-authored and co-authored four abstracts accepted at the 2026 SOBP Annual Meeting, and co-authored an abstract presented at the 2025 CCNP Conference
-          - Presented MSc project at ARIA 2025; selected as 1 of 2 featured presenters out of a 120-person cohort for VIP guests
+          - Presented MSc project at ARIA 2025; selected as 1 of 2 featured presenters out of a 120-person cohort for VIP guests, including government officials, donors, industry partners, and university leaders
           - Co-authored a poster that won Best Poster at the 2025 U of T Institute of Medical Science Annual Summer Research Day
 
       - company: The Courtois CMR Research Group, McGill University Health Centre
@@ -78,12 +53,11 @@ cv:
         start_date: 2022-05
         end_date: 2025-02
         highlights:
-          - Developed a fully automated deep learning pipeline (TensorFlow) to classify cardiovascular pathology in non-contrast MRI images, achieving 92% accuracy
+          - Developed a fully automated deep learning pipeline (TensorFlow) to classify cardiovascular pathology in non-contrast cine cardiac MRI images, achieving an AUROC of 0.88
           - Conducted statistical analyses in R to evaluate the efficacy of novel MRI techniques
-          - Optimized cine MRI segmentation algorithms
-          - First-authored and co-authored abstracts presented at the SCMR Annual Scientific Sessions (2023, 2025)
-          - Created a comprehensive onboarding manual for clinically certified MRI analysis software
-          - Co-authored a manuscript under revision at Magnetic Resonance in Medicine
+          - Optimized cine cardiac MRI segmentation algorithms
+          - First-authored and co-authored three abstracts presented at the SCMR Annual Scientific Sessions (2023, 2025)
+          - Created a comprehensive onboarding user manual for clinically certified MRI analysis software
 
       - company: SickKids, Canadian Hospitals Injury Reporting and Prevention Program (CHIRPP)
         position: Data Analyst (Summer Internships)
@@ -91,7 +65,7 @@ cv:
         start_date: 2023-05
         end_date: 2024-08
         highlights:
-          - Wrote Python scripts and applied natural language processing to make clinical case summarization and information extraction 70% more efficient
+          - Wrote Python scripts and implemented natural language processing tools to increase the efficiency of clinical case summarization and information extraction by 50%
           - Analyzed clinical injury and mental health cases and reported key findings to the Public Health Agency of Canada
           - Co-authored an abstract presented orally at the 2023 T-CAIREM AI in Medicine Conference
 
@@ -103,25 +77,22 @@ cv:
         highlights:
           - Bred and managed transgenic mouse colonies
           - Digitally reconstructed 3D VIP interneuron morphologies using Neuromantic for neuronal analyses
-          - Presented a poster at the 2022 RI-MUHC Student Research Day
+          - Created a poster presented at the 2022 RI-MUHC Student Research Day
 
+    # NOTE: Teaching and Manuscript Peer Review are rendered like Awards (local override in
+    # _includes/cv/render.liquid): title, awarder (grey line), date (blue tag), summary (markdown).
+    # The tag is cut at the first plain hyphen "-", so write date ranges with an en dash "–".
+    # Manuscript Peer Review: one entry per year (newest at the top), journals as a bullet list in summary.
     Teaching:
-      - company: University of Toronto, Department of Computer Science
-        position: Computer Science Teaching Assistant
-        location: Toronto, ON
-        start_date: 2026-09
-        end_date: present
+      - title: "Teaching Assistant, CSC110Y1: Foundations of Computer Science I"
+        awarder: Department of Computer Science, University of Toronto
+        date: "2024, 2026 – present"
+        summary: "Led tutorials, coordinated TA marking sessions to keep grading fair and consistent, and helped the professor revise and design assessments."
 
-      - company: University of Toronto, Department of Computer Science
-        position: Teaching Assistant, CSC110Y1 (Foundations of Computer Science I)
-        location: Toronto, ON
-        start_date: 2024-09
-        end_date: 2024-12
-        highlights:
-          - Led tutorials to reinforce course material
-          - Coordinated and led TA marking sessions to keep grading fair and consistent
-          - Assisted the professor with revising and designing course assessments
-          - Graded student work with timely, constructive feedback
+      - title: Workshop Instructor
+        awarder: Scientific Computing Workshop Week, Centre for Addiction and Mental Health
+        date: "2025, 2026"
+        summary: "Taught *Introduction to Python and Data Wrangling*."
 
     Awards:
       - title: Mitacs Accelerate
@@ -134,15 +105,13 @@ cv:
         awarder: McGill University
         summary: Institutional leadership award ($300).
 
-    Peer Review:
-      - title: Biological Psychiatry
-        date: 2026
-      - title: "NeuroImage: Clinical"
-        date: 2026
-      - title: Proceedings of the National Academy of Sciences (PNAS)
-        date: 2026
-      - title: iScience
-        date: 2026
+    Manuscript Peer Review:
+      - date: "2026"
+        summary: |
+          - Biological Psychiatry
+          - NeuroImage: Clinical
+          - Proceedings of the National Academy of Sciences of the United States of America (PNAS)
+          - iScience
 
     Skills:
       - name: Programming Languages
@@ -150,4 +119,4 @@ cv:
         keywords: "Python, R, Bash, MATLAB, Java, C, SQL"
       - name: Tools and Frameworks
         icon: fa-solid fa-screwdriver-wrench
-        keywords: "PyTorch, PyTorch Geometric, TensorFlow, scikit-learn, NumPy, Pandas"
+        keywords: "PyTorch, PyTorch Geometric, TensorFlow, Hugging Face Transformers, scikit-learn, XGBoost, Optuna, SHAP, NumPy, Pandas, FreeSurfer, SLURM"

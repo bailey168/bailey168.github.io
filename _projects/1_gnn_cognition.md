@@ -1,25 +1,32 @@
 ---
 layout: page
 title: Predicting cognition from brain connectivity
-description: Graph neural networks and ML models on UK Biobank neuroimaging (60,000+ participants)
+description: Machine learning, autoencoders, and graph neural networks on UK Biobank brain imaging (65,000+ participants)
 importance: 1
-category: research
-related_publications: true
 ---
 
-**Where:** TIGRlab, Centre for Addiction and Mental Health (CAMH) · MSc project, now continuing in my PhD
+**Affiliation:** TIGRlab, Centre for Addiction and Mental Health (CAMH) · MSc project, continuing in my PhD · Manuscript submitted · Presented at ARIA 2025 (featured presenter) and SOBP 2026<br>
+**Code:** [github.com/bailey168/MIND_models](https://github.com/bailey168/MIND_models)
 
-**Question.** How well can a person's brain connectivity network, measured with MRI, predict their cognitive function? And which kinds of models make the most of that information?
+## Background
 
-**What I did**
+Cognitive ability varies widely between adults, and cognitive deficits are common across psychiatric and neurological disorders. It is still unclear which brain imaging features, and which kinds of models, best predict cognition. We compared classical machine learning and deep learning models side by side in the UK Biobank imaging cohort, with more than 65,000 participants.
 
-- Used neuroimaging-derived brain connectivity data from more than 60,000 UK Biobank participants
-- Developed **graph neural networks** and **autoencoders** in PyTorch / PyTorch Geometric that treat each brain as a graph
-- Benchmarked them against classical machine learning models (Elastic Net, PLS regression, XGBoost)
-- Presented the work at ARIA 2025, where I was selected as one of 2 featured presenters out of a 120-person cohort, and at SOBP 2026
+## Approach
 
-**Tools:** Python, PyTorch, PyTorch Geometric, scikit-learn, XGBoost
+- **Targets:** four cognitive tests: fluid intelligence, paired associate learning, symbol digit substitution, and trail making
+- **Predictors:** demographics alone, or combined with cortical thickness, MIND structural similarity (regional averages or full networks), or resting-state functional connectivity from 21 or 55 independent component analysis (ICA) components
+- **Models:** elastic net linear regression, partial least squares (PLS) regression, and XGBoost; age-guided autoencoders with MLP regression; and graph neural networks (GNNs), interpreted with regression coefficients, SHAP, and GNNExplainer
 
-<!-- TODO: add a figure (save it in assets/img/ and use the figure.liquid include, see docs/CUSTOMIZE.md) -->
+**MIND pipeline.** We built a parallel Python pipeline, run on a SLURM cluster, that computes Morphometric INverse Divergence (MIND) structural similarity networks for UK Biobank participants. It uses five FreeSurfer features: volume, surface area, cortical thickness, sulcal depth, and curvature.
 
-{% nocite ng2026gnn ng2026sobp ng2025aria %}
+## Findings
+
+- Functional connectivity predicted cognition best, and the finer-grained 55-component ICA functional connectivity performed best on all four tests
+- Elastic net linear regression achieved the strongest overall performance, with PLS regression and XGBoost close behind. The autoencoders and GNNs did not improve on these classical models
+- Most feature sets plateaued after several thousand participants, while 55-component ICA functional connectivity kept improving with more data
+- Predictive features were spread across large-scale brain networks, including the default mode, attention, and frontoparietal networks
+
+Next, we are using [reinforcement learning to sparsify these brain graphs](/projects/2_rl_graph_sparsification/).
+
+**Tools:** Python, PyTorch, PyTorch Geometric, scikit-learn, XGBoost, Optuna, SHAP, FreeSurfer, SLURM

@@ -89,3 +89,124 @@ html[data-theme="dark"] {
 .social .contact-icons {
   font-size: 3rem;
 }
+
+// ---------------------------------------------------------------------------
+// LOCAL ADDITION (bailey168.github.io), not in al_folio_core 1.0.15:
+// tidy the CV page. al-folio v1 uses Tailwind, not Bootstrap, so the CV lists
+// get the browser's default indent and bullet dots, and a site-wide table rule
+// draws grey lines around the date tags. These rules remove the indent so each
+// box's content starts at its heading's left edge (like Skills), remove the dots
+// and lines, and put each date tag + location above its title.
+// ---------------------------------------------------------------------------
+.cv ul.list-group {
+  padding-left: 0;
+  margin-left: 0;
+}
+.cv .list-group-item {
+  list-style: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+.cv table.table-cv td {
+  border-top: none;
+  text-align: left;
+}
+// Date tag and location sit on one line ABOVE each title (at every screen width),
+// so titles and bullets use the full box width and there is no empty left column
+.cv .list-group-item > .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+.cv .list-group-item > .row > div {
+  flex: 0 0 100%;
+  max-width: 100%;
+  width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+}
+.cv .list-group-item > .row > .col-md-2 {
+  transform: none;
+  text-align: left;
+  margin-bottom: 0.3rem;
+}
+.cv .list-group-item table.table-cv {
+  margin-bottom: 0;
+  border-collapse: collapse; // no default cell spacing, so the tag starts at the title's left edge
+}
+.cv .list-group-item table.table-cv td {
+  padding: 0;
+}
+.cv .list-group-item p.location {
+  line-height: 1;
+}
+.cv .list-group-item table.table-cv tbody {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 0.6rem;
+}
+.cv .list-group-item table.table-cv tr {
+  display: block;
+}
+// The gem indents titles and text with Tailwind's ml-1 / ml-md-4 and adds mt-2 above the text.
+// Tailwind keeps these in its "utilities" cascade layer, where !important beats any !important
+// outside a layer, so these overrides must sit in that same layer to win.
+@layer utilities {
+  .cv .list-group-item .ml-1,
+  .cv .list-group-item .ml-md-4 {
+    margin-left: 0 !important;
+  }
+  .cv .list-group-item > .row > div {
+    margin-top: 0 !important;
+  }
+}
+.cv p.location {
+  margin-bottom: 0;
+}
+// the template gives every date tag an inline 75px min-width, which stretches single years like "2025"
+.cv .list-group-item .badge {
+  min-width: 0 !important;
+}
+// Typography and spacing: smaller box titles, one body text size and weight in every box,
+// and no leftover empty space at the bottom of each box
+.cv .card-title {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+// box headings in weight 500 like the Publications section headings; the gem's
+// font-weight-medium class is a Tailwind utility, so this must sit in that layer to win
+@layer utilities {
+  .cv .card-title {
+    font-weight: 500 !important;
+  }
+}
+.cv .card-text {
+  font-weight: 400 !important;
+  font-size: 0.95rem;
+}
+.cv .card-text h6 {
+  font-size: 1rem;
+}
+// a little air between stacked role lines in one title (e.g. the three CAMH roles)
+.cv .list-group-item h6.title {
+  line-height: 1.4;
+}
+.cv .card ul.list-group,
+.cv .card ul.items,
+.cv .list-group-item ul {
+  margin-bottom: 0;
+}
+.cv .list-group-item {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.cv .list-group-item + .list-group-item {
+  margin-top: 1.25rem; // clear gap between entries
+}
+.cv .list-group-item p:last-child {
+  margin-bottom: 0;
+}
+// a markdown list in an Awards-style summary leaves an empty <p> before it (Manuscript Peer Review); hide it
+.cv .list-group-item p:empty {
+  display: none;
+}

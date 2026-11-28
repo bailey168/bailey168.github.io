@@ -6,8 +6,6 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Bailey
 middle_name:
 last_name: Ng
-contact_note: >
-  Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   PhD student in Computer Science at the University of Toronto and TIGRlab (CAMH), working on machine learning for brain connectivity and mental health.
 footer_text: >

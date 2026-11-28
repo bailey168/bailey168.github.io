@@ -1,22 +1,26 @@
 ---
 layout: page
 title: NLP for clinical injury data
-description: Automating case summarization and information extraction at SickKids (70% faster)
-importance: 5
-category: research
-related_publications: true
+description: Automating injury case detection and summarization from emergency department records at SickKids
+importance: 6
 ---
 
-**Where:** Canadian Hospitals Injury Reporting and Prevention Program (CHIRPP), SickKids · Summer internships 2023–2024
+**Affiliation:** Canadian Hospitals Injury Reporting and Prevention Program (CHIRPP), The Hospital for Sick Children (SickKids) · Summer internships 2023–2024 · Presented at T-CAIREM 2023
 
-**Problem.** Analysts summarize injury and mental health cases from free-text clinical narratives by hand, which takes a lot of time.
+## Background
 
-**What I did**
+CHIRPP is the Public Health Agency of Canada's surveillance system for injuries, poisonings, and mental health cases seen in emergency departments. Cases were extracted from medical records by hand, which had left more than 18 months of data unreported.
 
-- Wrote Python scripts that use natural language processing to automate case summarization and information extraction, making the workflow **70% more efficient**
-- Analyzed clinical injury and mental health cases and reported key findings to the Public Health Agency of Canada
-- Co-authored an oral presentation at the 2023 T-CAIREM AI in Medicine Conference
+## Approach
 
-**Tools:** Python, NLP
+We built a pipeline that processes SickKids emergency department records:
 
-{% nocite zhang2023tcairem %}
+1. A rule-based step keeps the relevant sections of each record
+2. A fine-tuned BERT model flags cases that need reporting (trained on about 120,000 notes)
+3. A T5 model summarizes the flagged cases for human review
+
+## Findings
+
+The case classifier reached **94% precision** and **87% recall**, and the summaries were close to human-written ones. The first version cut the time spent on this work by **50%**.
+
+**Tools:** Python, PyTorch, BERT, T5

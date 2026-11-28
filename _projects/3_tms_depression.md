@@ -1,20 +1,29 @@
 ---
 layout: page
 title: Predicting depression treatment response
-description: Brain connectivity predictors of response to brain stimulation (CARTBIND trial)
+description: Brain connectivity biomarkers that predict response to brain stimulation and serotonergic medication
 importance: 3
-category: research
-related_publications: true
 ---
 
-**Where:** TIGRlab, CAMH
+**Affiliation:** TIGRlab, Centre for Addiction and Mental Health (CAMH) · Manuscript in preparation · Presented at the 2025 U of T IMS Summer Research Day (Best Poster), CCNP 2025, and SOBP 2026
 
-**Question.** Can brain connectivity measured before treatment predict who will respond to repetitive transcranial magnetic stimulation (rTMS) for major depression?
+## Background
 
-**What I did**
+More than a third of people with major depression don't respond to frontline treatments, and there is no reliable way to know in advance which treatment will work for whom. Brain imaging collected before treatment may predict who will respond, and to which treatment.
 
-- Ran statistical and machine learning analyses on resting-state functional connectivity from the CARTBIND clinical trial
-- Separately, identified resting-state functional connectivity correlates of neuroticism in people with major depression
-- Contributed to abstracts at CCNP 2025, the IMS Summer Research Day 2025 (Best Poster award) and SOBP 2026
+## Brain stimulation (CARTBIND trial)
 
-{% nocite giansante2026sobp zhukovsky2025ccnp giansante2025ims alibrahim2026sobp %}
+In 174 participants who received repetitive transcranial magnetic stimulation (rTMS), we trained elastic net logistic regression models to predict treatment response. The models used clinical features plus either whole-brain MIND structural similarity networks or functional connectivity of the left dorsolateral prefrontal cortex (dlPFC), the stimulation target.
+
+Both types of brain connectivity greatly improved prediction over clinical features alone. MIND structural similarity performed best, closely followed by left-dlPFC functional connectivity. Lower left-dlPFC connectivity with the posterior insula, anterior cingulate, and occipital regions, and higher connectivity with the anterior insula, parietal, and prefrontal regions, predicted better response.
+
+## Across trials and treatments
+
+We trained elastic net logistic regression models on clinical features and seed-based functional connectivity of the dorsal anterior cingulate cortex and dlPFC, pooled across clinical trials:
+
+- a **serotonergic medication** model, trained across EMBARC and CAN-BIND-1
+- a **brain stimulation** (rTMS) model, trained across CARTBIND and THREE-D
+
+The models generalized well across trials, and the medication model held up in an independent medication trial. For the same patients, the two models' predictions were unrelated, which suggests each captures treatment-specific information that could help choose between treatments. We are now adding more trials.
+
+**Tools:** Python, scikit-learn
