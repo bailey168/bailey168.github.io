@@ -56,6 +56,13 @@ html[data-theme="dark"] {
   --global-hover-color: #0086fe;
 }
 
+// LOCAL ADDITION: paper titles and manuscript statuses on /publications/ in a clearly heavier weight. The gem uses
+// font-weight: bolder (and <strong> in the note is bolder too), which on the light 300 body text is only 400.
+.publications ol.bibliography li .title,
+.publications ol.bibliography li .periodical strong {
+  font-weight: 500;
+}
+
 // LOCAL ADDITION: readable section headings on /publications/ (gem default is the faint divider colour, right-aligned)
 .publications h2.bibliography {
   color: var(--global-text-color);
