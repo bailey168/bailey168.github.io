@@ -1,6 +1,6 @@
 ---
 layout: page
-title: NLP for clinical injury data
+title: Natural language processing for clinical injury data
 description: Automating injury case detection and summarization from emergency department records at SickKids
 importance: 6
 ---

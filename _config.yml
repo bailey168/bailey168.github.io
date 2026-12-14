@@ -7,7 +7,7 @@ first_name: Bailey
 middle_name:
 last_name: Ng
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  PhD student in Computer Science at the University of Toronto and TIGRlab (CAMH), working on machine learning for brain connectivity and mental health.
+  PhD student in Computer Science at the University of Toronto and the Translational Imaging-Genetics Laboratory (TIGRLab) at the Centre for Addiction and Mental Health, working on machine learning for brain connectivity and mental health.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.

@@ -17,7 +17,7 @@ Using Twitter-STMHD (users who self-reported one of eight DSM-5 disorders, plus 
 
 - **Symptom scoring:** a distilled MentalBERT model scores each tweet on 38 DSM-5 symptoms, 50× faster than the original zero-shot classifier
 - **Risky posts stream:** a transformer attends across each user's 25 most symptom-heavy tweets
-- **Symptom stream:** an MLP over symptom scores across the user's whole history
+- **Symptom stream:** a multilayer perceptron over symptom scores across the user's whole history
 - **Combined model:** a projection layer fuses the two streams
 
 ## Findings

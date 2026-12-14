@@ -1,6 +1,6 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Projects in machine learning for neuroimaging, wearables, cardiac imaging, and clinical data.
 nav: true

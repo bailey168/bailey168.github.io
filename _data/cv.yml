@@ -15,7 +15,7 @@ cv:
   sections:
     Education:
       - studyType: PhD in Computer Science
-        institution: "University of Toronto · Supervised by Professors Peter Zhukovsky and Arvind Gupta"
+        institution: "University of Toronto · Supervised by Drs. Peter Zhukovsky and Arvind Gupta"
         location: Toronto, ON
         start_date: 2026-09
         end_date: present
@@ -33,31 +33,31 @@ cv:
         end_date: 2024-04
 
     Experience:
-      - company: Centre for Addiction and Mental Health (CAMH), TIGRlab
+      - company: Centre for Addiction and Mental Health (CAMH), Translational Imaging-Genetics Laboratory (TIGRLab)
         position: "PhD Student (Sept 2026 – present)<br>Research Analyst (Jan – Sept 2026)<br>Machine Learning Intern (May – Dec 2025)"
         location: Toronto, ON
         start_date: 2025-05
         end_date: present
         highlights:
-          - Developed graph neural networks and autoencoders (PyTorch) and machine learning models (Elastic Net, PLS regression, XGBoost) to predict cognitive function from neuroimaging data in the UK Biobank (65,000+ participants)
-          - Designed a scalable, parallel Python pipeline on a SLURM cluster to compute Morphometric INverse Divergence (MIND) structural similarity networks from brain MRI
-          - Conducted statistical and machine learning analyses to identify resting-state functional connectivity correlates of neuroticism and to predict response to serotonergic medication and brain stimulation across multiple clinical trials
-          - Mentored new trainees in Python programming, statistical analysis, and model development
-          - First-authored and co-authored four abstracts accepted at the 2026 SOBP Annual Meeting, and co-authored an abstract presented at the 2025 CCNP Conference
+          - Developed graph neural networks and autoencoders with PyTorch as well as machine learning models (Elastic Net, partial least squares regression, XGBoost) to predict cognitive function from neuroimaging data in the UK Biobank (65,000+ participants)
+          - Designed a scalable, parallel Python pipeline on a SLURM cluster to compute Morphometric INverse Divergence structural similarity networks from brain magnetic resonance imaging
+          - Conducted statistical and machine learning analyses to identify resting-state functional connectivity correlates of neuroticism and to predict response to antidepressants and brain stimulation across multiple clinical trials
+          - Mentored new trainees in the lab in Python programming, statistical analysis, and model development
+          - First-authored and co-authored four abstracts presented at the 2026 SOBP Annual Meeting, and co-authored an abstract presented at the 2025 CCNP Conference
           - Presented MSc project at ARIA 2025; selected as 1 of 2 featured presenters out of a 120-person cohort for VIP guests, including government officials, donors, industry partners, and university leaders
-          - Co-authored a poster that won Best Poster at the 2025 U of T Institute of Medical Science Annual Summer Research Day
+          - Co-authored a poster that won Best Poster at the 2025 University of Toronto Institute of Medical Science Annual Summer Research Day
 
       - company: The Courtois CMR Research Group, McGill University Health Centre
-        position: Cardiac MRI Research Assistant
+        position: Cardiac Magnetic Resonance Imaging Research Assistant
         location: Montreal, QC
         start_date: 2022-05
         end_date: 2025-02
         highlights:
-          - Developed a fully automated deep learning pipeline (TensorFlow) to classify cardiovascular pathology in non-contrast cine cardiac MRI images, achieving an AUROC of 0.88
-          - Conducted statistical analyses in R to evaluate the efficacy of novel MRI techniques
-          - Optimized cine cardiac MRI segmentation algorithms
-          - First-authored and co-authored three abstracts presented at the SCMR Annual Scientific Sessions (2023, 2025)
-          - Created a comprehensive onboarding user manual for clinically certified MRI analysis software
+          - Developed a fully automated deep learning pipeline (TensorFlow) to classify cardiovascular pathology in non-contrast cine cardiac magnetic resonance imaging scans, achieving an area under the receiver operating characteristic curve of 0.88
+          - Conducted statistical analyses in R to evaluate the efficacy of novel magnetic resonance imaging techniques
+          - Optimized cine cardiac magnetic resonance imaging segmentation algorithms
+          - First-authored and co-authored three abstracts presented at the Society for Cardiovascular Magnetic Resonance Annual Sessions conferences in 2023 and 2025
+          - Created a comprehensive onboarding user manual for cvi42, a clinically certified magnetic resonance imaging analysis software
 
       - company: SickKids, Canadian Hospitals Injury Reporting and Prevention Program (CHIRPP)
         position: Data Analyst (Summer Internships)
@@ -76,22 +76,22 @@ cv:
         end_date: 2022-09
         highlights:
           - Bred and managed transgenic mouse colonies
-          - Digitally reconstructed 3D VIP interneuron morphologies using Neuromantic for neuronal analyses
+          - Digitally reconstructed three-dimensional vasoactive intestinal peptide (VIP)-expressing interneuron morphologies using Neuromantic for neuronal analyses
           - Created a poster presented at the 2022 RI-MUHC Student Research Day
 
     # NOTE: Teaching and Manuscript Peer Review are rendered like Awards (local override in
     # _includes/cv/render.liquid): title, awarder (grey line), date (blue tag), summary (markdown).
     # The tag is cut at the first plain hyphen "-", so write date ranges with an en dash "–".
-    # Manuscript Peer Review: one entry per year (newest at the top), journals as a bullet list in summary.
+    # Manuscript Peer Review: one entry (title = reviewer role, date "2026 – present"), journals as a bullet list in summary.
     Teaching:
       - title: "Teaching Assistant, CSC110Y1: Foundations of Computer Science I"
         awarder: Department of Computer Science, University of Toronto
         date: "2024, 2026 – present"
-        summary: "Led tutorials, coordinated TA marking sessions to keep grading fair and consistent, and helped the professor revise and design assessments."
+        summary: "Led tutorials, coordinated teaching assistant marking sessions to keep grading fair and consistent, and helped the professor revise and design assessments."
 
       - title: Workshop Instructor
-        awarder: Scientific Computing Workshop Week, Centre for Addiction and Mental Health
-        date: "2025, 2026"
+        awarder: Scientific Computing Week, Centre for Addiction and Mental Health
+        date: "Annual"
         summary: "Taught *Introduction to Python and Data Wrangling*."
 
     Awards:
@@ -106,8 +106,11 @@ cv:
         summary: Institutional leadership award ($300).
 
     Manuscript Peer Review:
-      - date: "2026"
+      - title: Co-reviewer (with Dr. Peter Zhukovsky)
+        date: "2026 – present"
         summary: |
+          Independently evaluated manuscripts and drafted written critiques, then consolidated reviews with the senior reviewer in a consensus meeting before submission to the editor.
+
           - Biological Psychiatry
           - NeuroImage: Clinical
           - Proceedings of the National Academy of Sciences of the United States of America (PNAS)
@@ -119,4 +122,4 @@ cv:
         keywords: "Python, R, Bash, MATLAB, Java, C, SQL"
       - name: Tools and Frameworks
         icon: fa-solid fa-screwdriver-wrench
-        keywords: "PyTorch, PyTorch Geometric, TensorFlow, Hugging Face Transformers, scikit-learn, XGBoost, Optuna, SHAP, NumPy, Pandas, FreeSurfer, SLURM"
+        keywords: "PyTorch, PyTorch Geometric, TensorFlow, Hugging Face Transformers, scikit-learn, XGBoost, Optuna, SHAP, Seaborn, Matplotlib, NumPy, Pandas, FreeSurfer, SLURM"

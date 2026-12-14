@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Text-guided image compression with LLM captions
+title: Text-guided image compression with large language model captions
 description: Using GPT-generated captions and BERT embeddings to improve neural image compression
 importance: 8
 ---
@@ -16,7 +16,7 @@ TACO, a neural image compression model, improves quality by feeding a text capti
 We built **TACO-BITE**, an extension of TACO:
 
 - GPT-4o mini captions at three levels of detail: low, medium, and high
-- BERT as the text encoder in place of CLIP, and a lightweight CNN as the image encoder
+- BERT as the text encoder in place of CLIP, and a lightweight convolutional neural network as the image encoder
 - 8 variants trained on MS-COCO and tested on MS-COCO, Kodak, and CLIC
 
 ## Findings
@@ -26,4 +26,4 @@ We built **TACO-BITE**, an extension of TACO:
 - Medium-detail captions gave the best image quality, and high-detail captions gave the smallest files
 - The caption detail used in training mattered more than the detail used at test time
 
-**Tools:** Python, PyTorch, OpenAI API (GPT-4o mini), BERT, CLIP
+**Tools:** Python, PyTorch, OpenAI application programming interface (GPT-4o mini), BERT, CLIP

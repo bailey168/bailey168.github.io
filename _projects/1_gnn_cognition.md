@@ -5,7 +5,7 @@ description: Machine learning, autoencoders, and graph neural networks on UK Bio
 importance: 1
 ---
 
-**Affiliation:** TIGRlab, Centre for Addiction and Mental Health (CAMH) · MSc project, continuing in my PhD · Manuscript submitted · Presented at ARIA 2025 (featured presenter) and SOBP 2026<br>
+**Affiliation:** Translational Imaging-Genetics Laboratory (TIGRLab), Centre for Addiction and Mental Health (CAMH) · MSc project, continuing in my PhD · Manuscript submitted · Presented at ARIA 2025 (featured presenter) and SOBP 2026<br>
 **Code:** [github.com/bailey168/MIND_models](https://github.com/bailey168/MIND_models)
 
 ## Background
@@ -15,16 +15,16 @@ Cognitive ability varies widely between adults, and cognitive deficits are commo
 ## Approach
 
 - **Targets:** four cognitive tests: fluid intelligence, paired associate learning, symbol digit substitution, and trail making
-- **Predictors:** demographics alone, or combined with cortical thickness, MIND structural similarity (regional averages or full networks), or resting-state functional connectivity from 21 or 55 independent component analysis (ICA) components
-- **Models:** elastic net linear regression, partial least squares (PLS) regression, and XGBoost; age-guided autoencoders with MLP regression; and graph neural networks (GNNs), interpreted with regression coefficients, SHAP, and GNNExplainer
+- **Predictors:** demographics alone, or combined with cortical thickness, Morphometric INverse Divergence structural similarity (regional averages or full networks), or resting-state functional connectivity from 21 or 55 independent component analysis components
+- **Models:** elastic net linear regression, partial least squares regression, and XGBoost; age-guided autoencoders with multilayer perceptron regression; and graph neural networks, interpreted with regression coefficients, SHAP, and GNNExplainer
 
-**MIND pipeline.** We built a parallel Python pipeline, run on a SLURM cluster, that computes Morphometric INverse Divergence (MIND) structural similarity networks for UK Biobank participants. It uses five FreeSurfer features: volume, surface area, cortical thickness, sulcal depth, and curvature.
+**Structural similarity pipeline.** We built a parallel Python pipeline, run on a SLURM cluster, that computes Morphometric INverse Divergence structural similarity networks for UK Biobank participants. It uses five FreeSurfer features: volume, surface area, cortical thickness, sulcal depth, and curvature.
 
 ## Findings
 
-- Functional connectivity predicted cognition best, and the finer-grained 55-component ICA functional connectivity performed best on all four tests
-- Elastic net linear regression achieved the strongest overall performance, with PLS regression and XGBoost close behind. The autoencoders and GNNs did not improve on these classical models
-- Most feature sets plateaued after several thousand participants, while 55-component ICA functional connectivity kept improving with more data
+- Functional connectivity predicted cognition best, and the finer-grained 55-component independent component analysis functional connectivity performed best on all four tests
+- Elastic net linear regression achieved the strongest overall performance, with partial least squares regression and XGBoost close behind. The autoencoders and graph neural networks did not improve on these classical models
+- Most feature sets plateaued after several thousand participants, while 55-component independent component analysis functional connectivity kept improving with more data
 - Predictive features were spread across large-scale brain networks, including the default mode, attention, and frontoparietal networks
 
 Next, we are using [reinforcement learning to sparsify these brain graphs](/projects/2_rl_graph_sparsification/).
