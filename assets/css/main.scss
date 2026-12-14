@@ -63,6 +63,19 @@ html[data-theme="dark"] {
   font-weight: 500;
 }
 
+// LOCAL ADDITION: cap figure height on /publications/ so a tall figure (multitask.jpg is nearly square) doesn't
+// stretch its entry and leave a gap before the next one. Wide figures are unaffected; tall ones get a bit narrower.
+.publications ol.bibliography li img.preview {
+  width: auto;
+  max-width: 100%;
+  max-height: 7.5rem;
+  display: block; // no inline-image gap below
+}
+.publications ol.bibliography li .abbr:has(img.preview),
+.publications ol.bibliography li .abbr figure {
+  margin-bottom: 0;
+}
+
 // LOCAL ADDITION: readable section headings on /publications/ (gem default is the faint divider colour, right-aligned)
 .publications h2.bibliography {
   color: var(--global-text-color);
