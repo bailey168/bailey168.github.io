@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Forecasting depression episodes from Fitbit data
-description: Using longitudinal wearable data from the All of Us cohort to forecast major depressive disorder episodes
+description: Using longitudinal wearable data from the All of Us cohort (17,000+ participants) to forecast major depressive disorder episodes
 importance: 4
 ---
 
@@ -14,7 +14,7 @@ Forecasting major depressive disorder episodes before they are diagnosed could a
 ## Approach
 
 - **Data:** Fitbit data linked to electronic health records in the National Institutes of Health _All of Us_ Research Program
-- **Cohort:** people with a recorded major depressive disorder episode, each matched in time to several people without one, after clinical exclusions and quality checks for each day of data
+- **Cohort:** more than 17,000 participants: people with a recorded major depressive disorder episode, each matched in time to several people without one, after clinical exclusions and quality checks for each day of data
 - **Windows:** the 5 to 180 days before diagnosis, under two rules for how complete the data must be
 - **Models:** an elastic net logistic regression baseline on the mean and standard deviation of each daily feature, followed by missingness-aware long short-term memory, GRU-D, and Transformer models on the daily sequences, interpreted with GradientSHAP
 

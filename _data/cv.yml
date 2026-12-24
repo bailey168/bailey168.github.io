@@ -122,4 +122,4 @@ cv:
         keywords: "Python, R, Bash, MATLAB, Java, C, SQL"
       - name: Tools and Frameworks
         icon: fa-solid fa-screwdriver-wrench
-        keywords: "PyTorch, PyTorch Geometric, TensorFlow, Hugging Face Transformers, scikit-learn, XGBoost, Optuna, SHAP, Seaborn, Matplotlib, NumPy, Pandas, FreeSurfer, SLURM"
+        keywords: "PyTorch, PyTorch Geometric, TensorFlow, Hugging Face Transformers, scikit-learn, XGBoost, Optuna, SHAP, Git, GitHub, Seaborn, Matplotlib, NumPy, Pandas, FreeSurfer, SLURM"

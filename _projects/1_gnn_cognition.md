@@ -5,8 +5,9 @@ description: Machine learning, autoencoders, and graph neural networks on UK Bio
 importance: 1
 ---
 
-**Affiliation:** Translational Imaging-Genetics Laboratory (TIGRLab), Centre for Addiction and Mental Health (CAMH) · MSc project, continuing in my PhD · Manuscript submitted · Presented at ARIA 2025 (featured presenter) and SOBP 2026<br>
-**Code:** [github.com/bailey168/MIND_models](https://github.com/bailey168/MIND_models)
+**Affiliation:** Translational Imaging-Genetics Laboratory (TIGRLab), Centre for Addiction and Mental Health (CAMH) · MSc project, continuing in my PhD · Manuscript under review · Presented at ARIA 2025 (featured presenter) and SOBP 2026<br>
+**Code:** [github.com/bailey168/MIND_models](https://github.com/bailey168/MIND_models)<br>
+**Preprint:** [Research Square](https://doi.org/10.21203/rs.3.rs-11825410/v1)
 
 ## Background
 
