@@ -1,28 +1,32 @@
 ---
 layout: page
 title: Brain graph sparsification with reinforcement learning
-description: A deep reinforcement learning agent that prunes brain connectivity graphs to improve cognitive prediction and interpretability
+description: Testing whether a deep reinforcement learning agent can prune brain connectivity graphs while preserving cognitive prediction (65,000+ participants)
 importance: 2
 ---
 
-**Course:** ECE1508 Reinforcement Learning, University of Toronto (PhD) · In progress, manuscript in preparation
+**Course:** ECE1508 Reinforcement Learning, University of Toronto (PhD) · Manuscript in preparation
 
 ## Background
 
-Resting-state functional connectivity can be represented as a graph, with brain networks as nodes and their connections as edges. Graph neural networks can predict cognition from these graphs, but the graphs are dense, and it is hard to tell which connections drive the predictions. In [our earlier work](/projects/1_gnn_cognition/), removing any connections from the functional connectivity graphs made graph neural network predictions worse. A previous study used reinforcement learning to remove whole nodes from brain connectivity graphs before graph neural network classification and observed better classification of mild cognitive impairment, although in a small sample.
-
-We use deep reinforcement learning to remove individual edges instead, with two aims: improving graph neural network prediction of cognition, and producing sparser graphs that are easier to interpret.
+Resting-state functional connectivity can be represented as a graph, with brain networks as nodes and their connections as edges. These graphs predict cognition, but they are dense and noisy, so it is hard to tell which connections matter. A common fix is to keep only the strongest edges, which assumes that strength reflects relevance to cognition. We tested whether deep reinforcement learning could instead learn which edges to remove for each person, building on [our earlier work](/projects/1_gnn_cognition/) and on a previous study that removed whole brain regions.
 
 ## Approach
 
-- **Agent:** a proximal policy optimization agent decides, for each participant's functional connectivity graph, which edges to keep or remove
-- **Predictor:** a graph neural network predicts cognitive performance from the pruned graph
-- **Reward:** prediction accuracy, plus an optional sparsity term to study the trade-off between accuracy and graph size
-- **Data:** UK Biobank resting-state functional connectivity and four cognitive tests, starting with 21-node graphs on a subset of participants before scaling to 55-node graphs and the full cohort
-- **Baselines:** random edge removal, edge-weight thresholding, and an existing learning-based sparsification method
+- **Data:** fluid intelligence scores and 55-component independent component analysis functional connectivity from more than 65,000 UK Biobank participants
+- **Agent:** a proximal policy optimization agent removes 5% of the edges at a time and decides when to stop
+- **Reward:** the reduction in prediction error of a frozen graph convolutional network, plus a bonus for removing edges
+- **Evaluation:** a new graph convolutional network, trained on the pruned graphs and tested on held-out participants
+- **Baselines:** top-K thresholding, which keeps the strongest edges, and random edge removal
 
-## Expected outputs
+## Findings
 
-A sparsification framework, a comparison of prediction accuracy and graph sparsity across methods, and the brain networks that are consistently kept across participants, compared with the neuroimaging literature.
+- The agent did slightly better than random edge removal, but did not outperform top-K thresholding at any sparsity level
+- It learned a largely shared set of edges rather than a personalized one, and the edges it kept changed between training runs
+- It often removed frontoparietal network connections, which are known to support fluid intelligence
+- Removing edges generally lowered accuracy for every method, which suggests that predictive information is spread across many connections
+- Adding residual connections to the graph convolutional network improved prediction more than any sparsification method
+
+Next, we plan to try smaller removal steps and larger 360-node graphs.
 
 **Tools:** Python, PyTorch, PyTorch Geometric, Optuna

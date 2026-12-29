@@ -28,6 +28,6 @@ Cognitive ability varies widely between adults, and cognitive deficits are commo
 - Most feature sets plateaued after several thousand participants, while 55-component independent component analysis functional connectivity kept improving with more data
 - Predictive features were spread across large-scale brain networks, including the default mode, attention, and frontoparietal networks
 
-Next, we are using [reinforcement learning to sparsify these brain graphs](/projects/2_rl_graph_sparsification/).
+In a follow-up project, we used [reinforcement learning to sparsify these brain graphs](/projects/2_rl_graph_sparsification/).
 
 **Tools:** Python, PyTorch, PyTorch Geometric, scikit-learn, XGBoost, Optuna, SHAP, FreeSurfer, SLURM
