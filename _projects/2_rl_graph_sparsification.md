@@ -29,6 +29,6 @@ Resting-state functional connectivity can be represented as a graph, with brain 
 - Removing edges generally lowered accuracy for every method, which suggests that predictive information is spread across many connections
 - Adding residual connections to the graph convolutional network improved prediction more than any sparsification method
 
-Next, we plan to try smaller removal steps, so that each reward gives a clearer signal about individual edges. We also plan to use larger graphs with 360 nodes. Our 55-node graphs have only 1,485 edges, and the results suggest that many of them carry useful information, which leaves little noise for the agent to remove. A 360-node graph has more than 64,000 edges, and many more of them may be noisy, so it could benefit more from reinforcement learning sparsification.
+Next, we plan to try smaller removal steps, so that each reward gives a clearer signal about individual edges. We also plan to use larger graphs with 360 nodes. Our 55-node graphs have only 1,485 edges, and the results suggest that many of them carry useful information, which leaves little noise for the agent to remove. A 360-node graph has more than 64,000 edges and may contain more noise, so reinforcement learning sparsification might be more useful there.
 
 **Tools:** Python, PyTorch, PyTorch Geometric, Optuna
