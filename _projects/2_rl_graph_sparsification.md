@@ -19,6 +19,8 @@ Resting-state functional connectivity can be represented as a graph, with brain 
 - **Evaluation:** a new graph convolutional network, trained on the pruned graphs and tested on held-out participants
 - **Baselines:** top-K thresholding, which keeps the strongest edges, and random edge removal
 
+{% include figure.liquid path="assets/img/projects/rl_design.jpg" class="img-fluid" zoomable=true alt="Diagram of the three steps: training the predictor, training the reinforcement learning agent, and evaluating with a new predictor" caption="Study design. (a) We train a graph convolutional network to predict fluid intelligence. (b) With that network frozen, the agent learns which edges to remove and when to stop. (c) We train and test a new network on the pruned graphs." %}
+
 ## Findings
 
 - The agent did slightly better than random edge removal, but did not outperform top-K thresholding at any sparsity level
@@ -27,6 +29,6 @@ Resting-state functional connectivity can be represented as a graph, with brain 
 - Removing edges generally lowered accuracy for every method, which suggests that predictive information is spread across many connections
 - Adding residual connections to the graph convolutional network improved prediction more than any sparsification method
 
-Next, we plan to try smaller removal steps and larger 360-node graphs.
+Next, we plan to try smaller removal steps, so that each reward gives a clearer signal about individual edges. We also plan to use larger graphs with 360 nodes. Our 55-node graphs have only 1,485 edges, and the results suggest that many of them carry useful information, which leaves little noise for the agent to remove. A 360-node graph has more than 64,000 edges, and many more of them may be noisy, so it could benefit more from reinforcement learning sparsification.
 
 **Tools:** Python, PyTorch, PyTorch Geometric, Optuna

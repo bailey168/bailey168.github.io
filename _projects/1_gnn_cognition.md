@@ -21,6 +21,8 @@ Cognitive ability varies widely between adults, and cognitive deficits are commo
 
 **Structural similarity pipeline.** We built a parallel Python pipeline, run on a SLURM cluster, that computes Morphometric INverse Divergence structural similarity networks for UK Biobank participants. It uses five FreeSurfer features: volume, surface area, cortical thickness, sulcal depth, and curvature.
 
+{% include figure.liquid path="assets/img/publication_preview/gnn.jpg" class="img-fluid" zoomable=true alt="Diagram of the predictor sets, model types, cognitive targets, and interpretation methods" caption="Study overview. (A) Predictors, models, cognitive tests, and interpretation methods. (B) Graph neural network. (C) Age-guided autoencoder." %}
+
 ## Findings
 
 - Functional connectivity predicted cognition best, and the finer-grained 55-component independent component analysis functional connectivity performed best on all four tests
